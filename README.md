@@ -12,32 +12,32 @@ servicios que puedo ofrecer y los casos reales que los respaldan.
 ### 📚 Puesta al día de contabilidades atrasadas
 Clasifico, registro y concilio vigencias completas sin contabilizar, con
 prioridad en los vencimientos de exógena y renta.
-*Respaldo:* reconstruí la contabilidad 2021 de una empresa (3.000+ documentos) en un mes. → [Transervi](./detalles/Transervi.md)
+*Respaldo:* reconstruí la contabilidad 2021 de una empresa (3.000+ documentos) en un mes. → [Transervi](./Detalles/Transervi.md)
 
 ### 🔍 Depuración y conciliaciones
 Conciliaciones bancarias, de caja, cartera, pasivos, cuentas de orden y cuentas
 recíprocas; depuración de saldos sin soporte y estados financieros ajustados.
-*Respaldo:* saneamiento contable de una empresa de servicios públicos. → [Electrovichada](./detalles/Electrovichada.md)
+*Respaldo:* saneamiento contable de una empresa de servicios públicos. → [Electrovichada](./Detalles/Electrovichada.md)
 
 ### 🧾 Revisión y corrección tributaria
 Revisión de bases y liquidación de IVA, Retefuente, ICA y ReteICA; formatos de
 exógena e industria y comercio; saneamiento de pendientes ante la DIAN.
-*Respaldo:* corregí una base de ReteICA mal liquidada y evité un sobrepago de ~$300 millones. → [Electrovichada](./detalles/Electrovichada.md)
+*Respaldo:* corregí una base de ReteICA mal liquidada y evité un sobrepago de ~$300 millones. → [Electrovichada](./Detalles/Electrovichada.md)
 
 ### 🛡️ Auditoría y control interno
 Diseño y ejecución de auditorías internas por ciclo contable (ingresos, egresos,
 cartera, nómina e impuestos), informes de hallazgos y acompañamiento de mejoras.
-*Respaldo:* diseñé el esquema de auditoría interna de una empresa desde cero. → [FERVICOM](./detalles/FERVICOM.md)
+*Respaldo:* diseñé el esquema de auditoría interna de una empresa desde cero. → [FERVICOM](./Detalles/FERVICOM.md)
 
 ### 📋 Estandarización de procesos contables (ISO 9001)
 Mapeo y documentación de procedimientos, responsables, controles e indicadores
 para que el área contable sea trazable y auditable.
-*Respaldo:* documenté más de 8 procedimientos operativos bajo ISO 9001. → [INLOGISTIC](./detalles/INLOGISTIC.md)
+*Respaldo:* documenté más de 8 procedimientos operativos bajo ISO 9001. → [INLOGISTIC](./Detalles/INLOGISTIC.md)
 
 ### 💼 Nómina, tesorería y flujo de caja
 Liquidación de nómina y novedades, seguridad social y parafiscales; control del
 flujo de caja diario, pagos a proveedores y relación con bancos.
-*Respaldo:* lo hago hoy como Analista Contable. → [INLOGISTIC](./detalles/INLOGISTIC.md)
+*Respaldo:* lo hago hoy como Analista Contable. → [INLOGISTIC](./Detalles/INLOGISTIC.md)
 
 ## Cómo trabajo
 
