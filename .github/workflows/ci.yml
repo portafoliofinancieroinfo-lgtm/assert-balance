@@ -1,0 +1,28 @@
+name: CI qa-bootcamp
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validacion:
+    name: Validación de sintaxis y recolección pytest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependencias
+        run: python3 -m pip install -r Configuracion/requirements.txt
+      - name: Compilar Python (sintaxis)
+        run: python3 -m compileall -q .
+      - name: Recolectar tests pytest (sin red externa)
+        run: |
+          pytest --collect-only -q 03-pruebas-de-api-python 04-proyecto-final-urban-grocers-qa
