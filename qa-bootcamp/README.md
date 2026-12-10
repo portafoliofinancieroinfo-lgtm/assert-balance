@@ -1,8 +1,8 @@
 # 🧪 Bootcamp QA — Portafolio de Prácticas
 
-Repositorio con los proyectos y ejercicios desarrollados durante mi bootcamp de
-**QA Testing**, organizados por tema y nivel de complejidad para facilitar su
-revisión.
+Repositorio con los proyectos y ejercicios del bootcamp de **QA Testing** de **TripleTen**.
+
+> **Nota:** estas prácticas las desarrollé para cumplir con los compromisos y entregables del bootcamp. Son trabajo de formación, no proyectos de clientes ni de producción; se conservan aquí como evidencia del proceso de aprendizaje, organizadas por tema y nivel de complejidad.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?logo=selenium&logoColor=white)
