@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="assert-balance: QA"/>
+<img src="assets/banner.svg" width="100%" alt="qa-portfolio: QA"/>
 
-# assert-balance
+# qa-portfolio
 
-**`assert debitos == creditos`** — pruebas de software con Python, pytest y Selenium.
+Pruebas de software con Python, pytest y Selenium.
 
 </div>
 
