@@ -1,7 +1,7 @@
 # Brian David Calero Torres
 **QA Tester** · Colombia
 
-Hola, soy QA Tester formado en TripleTen. Pruebo software para encontrar los
+Hola, soy QA Tester con formación en aseguramiento de calidad. Pruebo software para encontrar los
 errores antes de que lleguen al usuario: valido que cada sistema haga lo que
 promete, documento lo que falla y automatizo las pruebas para que se puedan
 repetir.
